@@ -1,14 +1,25 @@
-# CW-06 — Reflection notes
-Monica Sai Chalasani
+# CW-06 – React Reflection
 
-These are draft concept responses based on the five core modules, not the exact learning hub prompts. Review and personalize after running the project.
+**Name:** Monica Sai Chalasani  
+**Course:** CSC 6370 – Web Programming  
+**Project:** Fresh Produce Inventory
 
-1. **HelloWorld and JSX:** JSX allows HTML-like markup inside JavaScript. A class component extends Component and its render method returns the elements shown on the page. JSX uses className instead of class for CSS classes.
+### 1. HelloWorld and JSX
 
-2. **Counter and state:** The count belongs to the Counter component's state. Clicking Increase or Decrease calls setState using the previous count. React updates the displayed number when state changes. Reset sets the count back to zero.
+In this module, I learned how JSX allows us to write HTML-like elements inside JavaScript. I used a class component with a render() method to display the welcome message. I also understood why React uses className instead of class when applying CSS.
 
-3. **List and props:** App passes the inventory array to List through the items prop. List uses map to turn each object into a list element. Each element has a stable key so React can track it when the list changes.
+### 2. Counter and State
 
-4. **FilteredList:** The search text and category are stored in state. The filter compares names without case sensitivity and checks the selected category. Both conditions must match, except that All accepts any category. An empty result displays a message instead of a blank list.
+The Counter component helped me understand how state works in React. I used setState() to update the counter whenever the user clicks a button. React automatically updates the displayed count without refreshing the entire page.
 
-5. **App integration and styling:** App combines the components and shares the same inventory data with List and FilteredList. The stylesheet uses consistent spacing, green accents, and a responsive two-column layout that becomes one column on smaller screens. A live deployment should be tested separately from the local app.
+### 3. List and Props
+
+I learned how to pass data from a parent component to a child component using props. In my project, the List component receives inventory items from App and displays them using map(). I used unique keys to help React identify each item.
+
+### 4. FilteredList and Search
+
+I implemented a search box and category dropdown to filter fruits and vegetables. Both conditions work together so that only matching items are displayed. I also included a message when no items match the search.
+
+### 5. App Integration and Custom Styling
+
+I combined all the components into App.js to create a complete inventory application. For custom styling, I chose a simple green and white theme with readable text, consistent spacing, and a responsive layout. I also deployed the application using GitHub Pages and checked that the live website was working.
