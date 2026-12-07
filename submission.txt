@@ -1,0 +1,6 @@
+CW-06 JavaScript - React
+Name: Monica Sai Chalasani
+Project: Fresh Produce Inventory
+GitHub repository: [paste verified repository URL]
+GitHub Pages: [paste verified live URL]
+Reflection responses: reflections.md (review against actual prompts before submission)
